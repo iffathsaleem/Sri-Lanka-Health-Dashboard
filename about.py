@@ -28,13 +28,11 @@ def show_about():
     with st.container():
         st.title("About This Dashboard")
         
-        # Student Details Section
+        # Developer details
         st.markdown("""
         <div style="background-color: rgba(0,0,0,0.7); padding: 20px; border-radius: 10px; margin-bottom: 20px;">
-            <h3 style="color: white; margin-top: 0;">Student Details</h3>
-            <p style="color: white; margin-bottom: 5px;"><strong>Name:</strong> Iffath Saleem</p>
-            <p style="color: white; margin-bottom: 5px;"><strong>IIT ID:</strong> 20231818</p>
-            <p style="color: white; margin-bottom: 0;"><strong>UOW ID:</strong> W205156</p>
+            <h3 style="color: white; margin-top: 0;">Developer</h3>
+            <p style="color: white; margin-bottom: 0;"><strong>Name:</strong> Iffath Saleem</p>
         </div>
         """, unsafe_allow_html=True)
         
