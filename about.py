@@ -2,7 +2,7 @@ import streamlit as st
 from visualizations import show_interactive_map
 
 def show_about():
-    bg_image_url = "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/About.jpg"
+    bg_image_url = "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/About.jpg"
     
     st.markdown(
         f"""

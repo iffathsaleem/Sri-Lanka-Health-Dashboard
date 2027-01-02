@@ -6,10 +6,10 @@ from categories import categories
 from sidebar import SECTION_BACKGROUNDS, set_section_background
 
 background_images = {
-    "About": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/About.jpg",
-    "Overview": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Overview.jpg",
-    "Comparative Insights": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Comparative%20Insights.jpg",
-    "Executive Summary": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Key%20Indicator%20Highlights.jpg",
+    "About": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/About.jpg",
+    "Overview": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Overview.jpg",
+    "Comparative Insights": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Comparative%20Insights.jpg",
+    "Executive Summary": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Key%20Indicator%20Highlights.jpg",
     **SECTION_BACKGROUNDS
 }
 

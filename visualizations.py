@@ -513,7 +513,7 @@ def show_value_distribution(data, indicator_name):
 def show_comparative_section(health_data):
     initialize_visualization()
     
-    comparative_bg_img = 'https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Comparative%20Insights.jpg'
+    comparative_bg_img = 'https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Comparative%20Insights.jpg'
     set_background_image(comparative_bg_img)
     
     available_indicators = sorted(health_data['Indicator Name'].unique())
