@@ -2,18 +2,18 @@ import streamlit as st
 from categories import categories
 
 SECTION_BACKGROUNDS = {
-    "Mortality Rates Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Mortality%20Rates.jpeg",
-    "Maternal and Child Health Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Maternal%20and%20Child%20Health.jpg",
-    "Infectious Diseases Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Infectious%20Diseases.jpg",
-    "Health Expenditure Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Health%20Expenditures.jpg",
-    "Healthcare Infrastructure and Services Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Healthcare%20Infrastructure%20and%20Services.jpg",
-    "Water, Sanitation and Hygiene Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Water%2C%20Sanitation%2C%20and%20Hygiene.png",
-    "Non-communicable Diseases and Risk Factors Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Non-communicable%20Diseases%20and%20Risk%20Factors.jpg",
-    "Nutrition and Food Security Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Nutrition%20and%20Food%20Security.jpg",
-    "Demographic Indicators Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Demographic%20Insights.jpg",
-    "Reproductive Health Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Reproductive%20Health.jpg",
-    "Civil Registration Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Civil%20Registration.jpg",
-    "Injury and External Causes Analysis": "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Injury%20and%20External%20Causes.jpg"
+    "Mortality Rates Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Mortality%20Rates.jpeg",
+    "Maternal and Child Health Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Maternal%20and%20Child%20Health.jpg",
+    "Infectious Diseases Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Infectious%20Diseases.jpg",
+    "Health Expenditure Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Health%20Expenditures.jpg",
+    "Healthcare Infrastructure and Services Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Healthcare%20Infrastructure%20and%20Services.jpg",
+    "Water, Sanitation and Hygiene Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Water%2C%20Sanitation%2C%20and%20Hygiene.png",
+    "Non-communicable Diseases and Risk Factors Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Non-communicable%20Diseases%20and%20Risk%20Factors.jpg",
+    "Nutrition and Food Security Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Nutrition%20and%20Food%20Security.jpg",
+    "Demographic Indicators Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Demographic%20Insights.jpg",
+    "Reproductive Health Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Reproductive%20Health.jpg",
+    "Civil Registration Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Civil%20Registration.jpg",
+    "Injury and External Causes Analysis": "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Injury%20and%20External%20Causes.jpg"
 }
 
 def set_section_background(category):
@@ -68,7 +68,7 @@ def set_section_background(category):
         """, unsafe_allow_html=True)
         
 def set_sidebar_background():
-    sidebar_image_url = "https://raw.githubusercontent.com/iffathsaleem/DSPL_ICW/main/Images/Sidebar.png"
+    sidebar_image_url = "https://raw.githubusercontent.com/iffathsaleem/Sri-Lanka-Health-Dashboard/main/Images/Sidebar.png"
     st.markdown(f"""
     <style>
     [data-testid="stSidebar"] {{
