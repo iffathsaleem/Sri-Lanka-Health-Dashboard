@@ -19,7 +19,9 @@ How have health outcomes in Sri Lanka changed since 1960? This interactive dashb
 | Infant mortality per 1,000 live births | 68.1 (1960) | 5.6 (2022) |
 | DPT immunisation among children aged 12–23 months | 46% (1980) | 99% (2023) |
 
-These figures come from the bundled CSV. The latest year differs across series, so check the dates when comparing indicators.
+To verify the table, open the [CSV](Sri%20Lanka%20Health%20Statistics.csv) and filter `Indicator_Code` to `IND_157` for life expectancy, `IND_154` for infant mortality or `IND_038` for DPT immunisation. Sort by `Year` from oldest to newest and read the first and last `Value` for each code. Life expectancy is rounded to one decimal place.
+
+The latest year differs across series. For example, the 2023 DPT figure has no matching 2023 infant mortality observation in this dataset.
 
 ## Data and methods
 
